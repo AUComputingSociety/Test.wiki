@@ -1,6 +1,6 @@
 # Welcome to the Aberdeen University Computing Society Github Organisation.
 
-Remember we have a website [aucs.org.uk](http//aucs.org.uk/)
+Remember we have a website http//aucs.org.uk/
 
 If you have not already taken advantage of the free stuff that github showers on students head over to [education.github.com](https//education.github.com) and sign up to get some free stuff.
 
