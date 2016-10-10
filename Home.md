@@ -6,4 +6,4 @@ If you have not already taken advantage of the free stuff that github showers on
 
 Also we have [Teams](https://github.com/orgs/AUCSS/teams) which are the projects we doing, if you would like to be involved in one join up.
 
-We are organising through [Slack](https://aucss.slacl.com) so join there and we can get you added to the github organisation.
+We are organising through [Slack](https://aucss.slack.com) so join there and we can get you added to the github organisation.
